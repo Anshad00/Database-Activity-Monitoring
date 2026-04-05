@@ -1,0 +1,84 @@
+{
+    "logs": [
+        {
+            "user_id": 1,
+            "query_text": "DELETE FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:38:33.134639"
+        },
+        {
+            "user_id": 1,
+            "query_text": "SELECT * FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:38:33.134639"
+        },
+        {
+            "user_id": 1,
+            "query_text": "SELECT * FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:38:33.134639"
+        },
+        {
+            "user_id": 1,
+            "query_text": "SELECT * FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:26:05.255322"
+        },
+        {
+            "user_id": 1,
+            "query_text": "SELECT * FROM users WHERE username = ' OR 1=1 --",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:25:55.513966"
+        },
+        {
+            "user_id": 1,
+            "query_text": "DROP TABLE users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:25:45.888769"
+        },
+        {
+            "user_id": 1,
+            "query_text": "DELETE FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 09:25:37.420769"
+        },
+        {
+            "user_id": 1,
+            "query_text": "SELECT * FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 08:53:16.032277"
+        },
+        {
+            "user_id": 1,
+            "query_text": "DELETE FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 08:52:34.763213"
+        },
+        {
+            "user_id": 1,
+            "query_text": "SELECT * FROM users",
+            "status": "SUCCESS",
+            "timestamp": "2026-04-05 08:51:41.038368"
+        }
+    ],
+    "alerts": [
+        {
+            "user_id": 1,
+            "alert_type": "Dangerous Query",
+            "description": "DELETE without WHERE",
+            "severity": "HIGH"
+        },
+        {
+            "user_id": 1,
+            "alert_type": "Dangerous Query",
+            "description": "DELETE without WHERE",
+            "severity": "HIGH"
+        },
+        {
+            "user_id": 1,
+            "alert_type": "Dangerous Query",
+            "description": "DELETE without WHERE",
+            "severity": "HIGH"
+        }
+    ]
+}
